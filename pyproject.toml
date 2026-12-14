@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tiksi-afas"
+version = "0.1.0"
+description = "Uncertainty-aware autofocus and autostigmation for SEM-FASTGym"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [{ name = "Team Tiksi" }]
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.11",
+  "opencv-python>=4.8",
+  "gymnasium>=0.29",
+  "onnxruntime>=1.17",
+]
+
+[project.optional-dependencies]
+train = [
+  "stable-baselines3>=2.4",
+  "torch>=2.2",
+]
+offline = [
+  "sem-fastgym @ git+https://github.com/zzy-kevin/SEM-FASTGym.git@95d5048c8623050ba747a8a16940952c23c87350",
+]
+dev = [
+  "pytest>=7.4",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

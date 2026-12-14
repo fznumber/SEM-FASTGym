@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Tests and tooling
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+
+# SEM-FASTGym data and generated artefacts
+data/
+outputs/
+runs/
+wandb/
+*.zip
+*.npz
+*.npy
+*.log
+
+# Local configuration
+.env
+.DS_Store
