@@ -1,4 +1,4 @@
-from tiksi_afas import __version__
+from tilcayos_afas import __version__
 
 
 def test_package_version() -> None:

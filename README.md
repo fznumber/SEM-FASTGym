@@ -43,7 +43,7 @@ SEM-FASTGym/
 ├── configs/                 # benchmark and controller configurations
 ├── docs/                    # design notes, experiment protocol and results
 ├── scripts/                 # dataset and reproducibility helpers
-├── src/tiksi_afas/          # our controller and evaluation package
+├── src/tilcayos_afas/       # our controller and evaluation package
 ├── tests/                   # unit and contract tests
 ├── pyproject.toml
 └── THIRD_PARTY_NOTICES.md
